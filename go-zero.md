@@ -13,7 +13,7 @@ go-zero 包含极简的 API 定义和生成工具 goctl，可以根据定义的 
 * 自动校验客户端请求参数合法性
 * 大量微服务治理和并发工具包
 
-<img src="https://raw.githubusercontent.com/tal-tech/go-zero/blob/master/doc/images/architecture.png?raw=true" alt="架构图" width="1500" />
+<img src="https://raw.githubusercontent.com/tal-tech/go-zero/master/doc/images/architecture.png" alt="架构图" width="1500" />
 
 ## 1. go-zero框架背景
 
@@ -196,9 +196,3 @@ Content-Length: 0
 * [goctl使用帮助](doc/goctl.md)
 * [通过MapReduce降低服务响应时间](doc/mapreduce.md)
 * [关键字替换和敏感词过滤工具](doc/keywords.md)
-
-## 9. 微信交流群
-
-<img src="doc/images/wechat.jpg" alt="wechat" width="300" />
-
-Welcome to the go-zero wiki!
